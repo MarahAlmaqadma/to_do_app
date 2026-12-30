@@ -2,6 +2,8 @@
 
 A Flutter task manager that works offline and reminds you on time.
 
+*Work in progress: I'm still improving it.*
+
 ## Features
 
 - Add, edit, complete, and delete tasks
@@ -14,12 +16,3 @@ A Flutter task manager that works offline and reminds you on time.
 - **Flutter** and **Dart**
 - **Hive** for local storage
 - **flutter_local_notifications** for scheduled reminders
-
-## Run it
-
-```bash
-git clone https://github.com/MarahAlmaqadma/to_do_app.git
-cd to_do_app
-flutter pub get
-flutter run
-```
